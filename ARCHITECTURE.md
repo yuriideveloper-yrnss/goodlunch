@@ -54,7 +54,7 @@
 ### Components & Libs
 - **`components/ui/`**: Interactive micro-animations, loading animations, dialogs, reusable custom primitives (e.g., `apple-calendar-picker.tsx` for calendar date selection), and `PromoCodeBox.tsx` (1-click clipboard promo code copy box with multi-variant display).
 - **`components/winter/`**: Seasonal winter & Polish Christmas atmosphere components:
-  - `Snowfall.tsx`: Non-blocking adaptive max-FPS (60/90/120/144/240Hz) sprite-cached canvas snowfall overlay (`z-[55]`, `desynchronized`, respects `prefers-reduced-motion` and tab visibility).
+  - `Snowfall.tsx`: Non-blocking adaptive max-FPS (60/90/120/144/240Hz) sprite-cached canvas snowfall overlay (`z-[55]`, respects `prefers-reduced-motion` and tab visibility).
   - `FestiveButtonDecor.tsx`: Distinct SVG holiday button decorations (`fairy-lights` for Hero CTA, `pine-wrap` with *jarzębina* berries for Calculator CTA, `snow-cap` for mobile `StickyBottomCTA`, and `ribbon-bow` for form submit CTAs).
   - `HeroTopGarland.tsx`: Top-of-Hero festive glowing swag (scrolls naturally with Hero so it never overlaps scrolled sections).
   - `WinterDecor.tsx`: Asymmetrical Polish Christmas transparent PNG decorations (`mini-tree.png`, `pine-branch.png`, `polish-wreath.png`, `polish-ornaments.png`, `polish-pierniki.png`) across Hero, Features, Menu, Calculator, FAQ, LeadForm, and Footer sections.

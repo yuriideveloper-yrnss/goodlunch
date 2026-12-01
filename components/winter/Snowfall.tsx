@@ -122,9 +122,7 @@ export default function Snowfall() {
       if (isCancelled) return
       const canvas = canvasRef.current
       if (!canvas) return
-      const ctx =
-        canvas.getContext('2d', { alpha: true, desynchronized: true }) ||
-        canvas.getContext('2d')
+      const ctx = canvas.getContext('2d', { alpha: true })
       if (!ctx) return
 
       let width = window.innerWidth
@@ -317,7 +315,7 @@ export default function Snowfall() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className={`fixed inset-0 w-full h-full pointer-events-none select-none z-[55] will-change-transform [transform:translateZ(0)] transition-opacity duration-700 ${
+      className={`fixed inset-0 w-full h-full pointer-events-none select-none z-[55] bg-transparent transition-opacity duration-700 ${
         visible ? 'opacity-100' : 'opacity-0'
       }`}
     />
