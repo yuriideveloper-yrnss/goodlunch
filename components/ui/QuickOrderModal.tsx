@@ -166,7 +166,7 @@ export function QuickOrderModal({
                 {/* Header */}
                 <div className="mb-4 pr-8">
                   <span className="inline-block py-1 px-3 rounded-full bg-brand-orange/10 text-brand-orange text-xs font-bold mb-2">
-                    🔥 {isGlobal ? 'Polska' : (dict.hero.badge || 'Wrocław')} • -25% z kodem Jesień
+                    🔥 {isGlobal ? 'Polska' : (dict.hero.badge || 'Wrocław')} • -25% z kodem Zima
                   </span>
                   <h3 className="text-xl sm:text-2xl font-black text-brand-dark tracking-tight leading-tight">
                     {dict.calc.title || 'Wybierz swój zestaw'}

@@ -2,7 +2,7 @@ export const dictionary = {
   pl: {
     meta: {
       title: "GoodLunch | Jedzenie na dowóz Wrocław & Catering – Domowe obiady od 33,75 zł",
-      desc: "Pyszne domowe jedzenie na dowóz i catering dietetyczny we Wrocławiu. Świeże obiady, zupy i kolacje dostarczane bezpłatnie pod Twoje drzwi. Zniżka -25% na cały pierwszy koszyk z kodem Jesień (od 33,75 zł)!",
+      desc: "Pyszne domowe jedzenie na dowóz i catering dietetyczny we Wrocławiu. Świeże obiady, zupy i kolacje dostarczane bezpłatnie pod Twoje drzwi. Zniżka -25% na cały pierwszy koszyk z kodem Zima (od 33,75 zł)!",
       keywords: "jedzenie na dowóz Wrocław, dostawa jedzenia Wrocław, domowe obiady Wrocław dowóz, obiady z dowozem Wrocław, jedzenie do domu Wrocław, tani obiad Wrocław dostawa, polska kuchnia Wrocław dostawa, catering dietetyczny Wrocław, dieta pudełkowa Wrocław, tani catering Wrocław, zamów jedzenie online Wrocław, fit catering Wrocław, zupy na dowóz Wrocław, kolacja na dowóz Wrocław, dzień próbny catering Wrocław",
     },
     nav: {
@@ -13,8 +13,8 @@ export const dictionary = {
       cta: "Zamów",
     },
         promo: {
-      code: "Jesień",
-      badge: "Kod -25%: Jesień",
+      code: "Zima",
+      badge: "Kod -25%: Zima",
       label: "Kod rabatowy na 1. zamówienie:",
       helper: "Wpisz kod w koszyku w Mobilnym Cateringu, aby otrzymać rabat -25% na całe zamówienie!",
       copy_btn: "Kopiuj kod",
@@ -24,7 +24,7 @@ export const dictionary = {
       badge: "Wrocław: Jedzenie pod drzwi",
       title: "Pyszne domowe jedzenie na cały dzień w cenie burgera:",
       subtitle: "Zapomnij o gotowaniu i zakupach. Świeże posiłki (śniadanie, zupa, dania główne + świeży chleb) z bezpłatną dostawą pod drzwi we Wrocławiu.",
-      trial_price_label: "Z kodem Jesień (-25%)",
+      trial_price_label: "Z kodem Zima (-25%)",
       cta_main: "Zamów z rabatem -25%",
       cta_menu: "Zobacz menu",
     },
@@ -75,7 +75,7 @@ export const dictionary = {
       },
       unknown_btn: "Nie wiem ile potrzebuję",
       price_label: "Cena z kodem rabatowym (-25%):",
-      discount_tag: "Zniżka -25% z kodem Jesień naliczona",
+      discount_tag: "Zniżka -25% z kodem Zima naliczona",
       order_btn: "Zamów ten zestaw",
     },
     advisor: {
@@ -140,14 +140,14 @@ export const dictionary = {
       q4: "Czy dowozicie jedzenie na terenie całego Wrocławia?",
       a4: "Tak! Dowozimy jedzenie do każdej dzielnicy Wrocławia (m.in. Stare Miasto, Krzyki, Fabryczna, Psie Pole, Śródmieście, Jagodno, Ołtaszyn, Maślice) oraz w bezpośrednich okolicach. Bezpłatna dostawa wieczorna.",
       q5: "Czym GoodLunch różni się od zamawiania z Pyszne.pl lub restauracji?",
-      a5: "W cenie pojedynczego dania z restauracji (od 33,75 zł z kodem Jesień) otrzymujesz pełnowartościowe posiłki na cały dzień (śniadanie, obiad, kolacja). Zero gotowania, zmywania i czekania na kuriera w ciągu dnia.",
+      a5: "W cenie pojedynczego dania z restauracji (od 33,75 zł z kodem Zima) otrzymujesz pełnowartościowe posiłki na cały dzień (śniadanie, obiad, kolacja). Zero gotowania, zmywania i czekania na kuriera w ciągu dnia.",
     },
   },
 
   ua: {
     meta: {
       title: "GoodLunch | Доставка їжі Вроцлав & Кейтеринг – Домашні обіди від 33,75 зл",
-      desc: "Смачна домашня їжа з доставкою під двері у Вроцлаві. Свіжі обіди, супи та вечері на весь день за ціною фастфуду. Знижка -25% на перше замовлення з промокодом Jesień (всього від 33,75 zł)!",
+      desc: "Смачна домашня їжа з доставкою під двері у Вроцлаві. Свіжі обіди, супи та вечері на весь день за ціною фастфуду. Знижка -25% на перше замовлення з промокодом Zima (всього від 33,75 zł)!",
       keywords: "доставка їжі Вроцлав, домашні обіди Вроцлав, їжа з доставкою Вроцлав, доставка обідів Вроцлав, кейтеринг Вроцлав, раціони їжі Вроцлав, домашня кухня Вроцлав, замовити їжу онлайн Вроцлав, дешевий кейтеринг Вроцлав, правильне харчування Вроцлав, комплексна їжа Вроцлав, вечеря з доставкою Вроцлав, обіди в офіс Вроцлав, смачна їжа Вроцлав, їжа під двері Вроцлав, польська кухня доставка Вроцлав, їжа на замовлення Вроцлав",
     },
     nav: {
@@ -158,8 +158,8 @@ export const dictionary = {
       cta: "Замовити",
     },
         promo: {
-      code: "Jesień",
-      badge: "Промокод -25%: Jesień",
+      code: "Zima",
+      badge: "Промокод -25%: Zima",
       label: "Промокод на 1-е замовлення:",
       helper: "Введіть промокод у кошику Mobilny Catering, щоб отримати знижку -25% на все замовлення!",
       copy_btn: "Скопіювати",
@@ -169,7 +169,7 @@ export const dictionary = {
       badge: "Вроцлав: Їжа під двері",
       title: "Смачна домашня їжа на весь день за ціною одного бургера:",
       subtitle: "Забудь про готування та магазини. Свіжий раціон (сніданок, суп, основні страви + хліб) з безкоштовною доставкою під двері у Вроцлаві.",
-      trial_price_label: "З кодом Jesień (-25%)",
+      trial_price_label: "З кодом Zima (-25%)",
       cta_main: "Замовити зі знижкою -25%",
       cta_menu: "Подивитися меню",
     },
@@ -216,7 +216,7 @@ export const dictionary = {
       },
       unknown_btn: "Не знаю скільки треба",
       price_label: "Ціна за пробний день:",
-      discount_tag: "Знижка -25% з кодом Jesień врахована",
+      discount_tag: "Знижка -25% з кодом Zima врахована",
       order_btn: "Замовити цей набір",
     },
     advisor: {
@@ -281,14 +281,14 @@ export const dictionary = {
       q4: "Чи доставляєте ви по всьому Вроцлаву?",
       a4: "Так! Безкоштовна доставка здійснюється в усі райони Вроцлава (Stare Miasto, Krzyki, Fabryczna, Psie Pole, Śródmieście тощо). Кур'єр залишає пакет біля ваших дверей щовечора.",
       q5: "Чим GoodLunch відрізняється від замовлення з ресторану або Uber Eats?",
-      a5: "За ціною однієї ресторанної страви або бургера (від 33,75 zł з промокодом Jesień) ви отримуєте повноцінне домашнє харчування на весь день — сніданок, обід та вечерю, збалансовані за калоріями.",
+      a5: "За ціною однієї ресторанної страви або бургера (від 33,75 zł з промокодом Zima) ви отримуєте повноцінне домашнє харчування на весь день — сніданок, обід та вечерю, збалансовані за калоріями.",
     },
   },
 
   ru: {
     meta: {
       title: "GoodLunch | Доставка еды Вроцлав & Кейтеринг – Домашние обеды от 33,75 zł",
-      desc: "Вкусная домашняя еда с бесплатной доставкой до двери во Вроцлаве. Свежие обеды, супы и ужины на весь день по цене фастфуда. Скидка -25% на весь первый заказ по промокоду Jesień (всего от 33,75 zł)!",
+      desc: "Вкусная домашняя еда с бесплатной доставкой до двери во Вроцлаве. Свежие обеды, супы и ужины на весь день по цене фастфуда. Скидка -25% на весь первый заказ по промокоду Zima (всего от 33,75 zł)!",
       keywords: "доставка еды Вроцлав, домашние обеды Вроцлав, доставка обедов Вроцлав, кейтеринг Вроцлав, рационы еды Вроцлав, заказать еду Вроцлав, польская кухня доставка Вроцлав, еда на дом Вроцлав, здоровое питание Вроцлав, готовая еда Вроцлав, правильное питание Вроцлав, комплексные обеды Вроцлав, обед на работу Вроцлав, доставка ужинов Вроцлав, недорогой кейтеринг Вроцлав, еда под дверь Вроцлав, заказать рацион питания Вроцлав",
     },
     nav: {
@@ -299,8 +299,8 @@ export const dictionary = {
       cta: "Заказать",
     },
         promo: {
-      code: "Jesień",
-      badge: "Промокод -25%: Jesień",
+      code: "Zima",
+      badge: "Промокод -25%: Zima",
       label: "Промокод на 1-й заказ:",
       helper: "Введите промокод в корзине Mobilny Catering, чтобы получить скидку -25% на весь заказ!",
       copy_btn: "Скопировать",
@@ -310,7 +310,7 @@ export const dictionary = {
       badge: "Вроцлав: Еда до двери",
       title: "Вкусная домашняя еда на весь день по цене одного бургера:",
       subtitle: "Забудь о готовке и магазинах. Свежий рацион (завтрак, суп, основные блюда + хлеб) с бесплатной доставкой до двери во Вроцлаве.",
-      trial_price_label: "С кодом Jesień (-25%)",
+      trial_price_label: "С кодом Zima (-25%)",
       cta_main: "Заказать со скидкой -25%",
       cta_menu: "Посмотреть меню",
     },
@@ -357,7 +357,7 @@ export const dictionary = {
       },
       unknown_btn: "Не знаю сколько нужно",
       price_label: "Цена за пробный день:",
-      discount_tag: "Скидка -25% по коду Jesień учтена",
+      discount_tag: "Скидка -25% по коду Zima учтена",
       order_btn: "Заказать этот набор",
     },
     advisor: {
@@ -422,14 +422,14 @@ export const dictionary = {
       q4: "Доставляете ли вы по всему Вроцлаву?",
       a4: "Да! Бесплатная доставка осуществляется во все районы Вроцлава (Кшики, Фабрычна, Псе Поле, Старе Място, Сьрудместье и др.). Пакет доставляется прямо под дверь.",
       q5: "Чем GoodLunch отличается от доставки из ресторанов или Uber Eats?",
-      a5: "По цене одного ресторанного блюда (от 33,75 zł с промокодом Jesień) вы получаете полноценное домашнее питание на целый день: завтрак, обед и ужин без необходимости готовить и мыть посуду.",
+      a5: "По цене одного ресторанного блюда (от 33,75 zł с промокодом Zima) вы получаете полноценное домашнее питание на целый день: завтрак, обед и ужин без необходимости готовить и мыть посуду.",
     },
   },
 
   en: {
     meta: {
       title: "GoodLunch | Food Delivery Wroclaw & Diet Catering – Daily Meals from 33.75 zł",
-      desc: "Delicious home-cooked food delivery and meal prep in Wroclaw. Fresh lunches, dinners, and breakfasts delivered to your door. Get 25% off your first order with code Jesień (from 33.75 zł)!",
+      desc: "Delicious home-cooked food delivery and meal prep in Wroclaw. Fresh lunches, dinners, and breakfasts delivered to your door. Get 25% off your first order with code Zima (from 33.75 zł)!",
       keywords: "food delivery Wroclaw, home meal delivery Wroclaw, order food online Wroclaw, diet catering Wroclaw, meal prep Wroclaw, cheap food delivery Wroclaw, box diet Wroclaw, daily meal delivery Wroclaw, healthy food delivery Wroclaw",
     },
     nav: {
@@ -440,8 +440,8 @@ export const dictionary = {
       cta: "Order",
     },
         promo: {
-      code: "Jesień",
-      badge: "Code -25%: Jesień",
+      code: "Zima",
+      badge: "Code -25%: Zima",
       label: "Promo code for 1st order:",
       helper: "Enter code in the Mobilny Catering cart to get 25% off your entire first order!",
       copy_btn: "Copy code",
@@ -451,7 +451,7 @@ export const dictionary = {
       badge: "Wroclaw: Food to your door",
       title: "Delicious home meals for the whole day for the price of a burger:",
       subtitle: "Forget cooking and grocery shopping. Fresh meals (breakfast, soup, main dishes + bread) delivered to your door in Wroclaw.",
-      trial_price_label: "With code Jesień (-25%)",
+      trial_price_label: "With code Zima (-25%)",
       cta_main: "Order with 25% discount",
       cta_menu: "See the menu",
     },
@@ -498,7 +498,7 @@ export const dictionary = {
       },
       unknown_btn: "I don't know what I need",
       price_label: "Trial day price:",
-      discount_tag: "25% discount with code Jesień applied",
+      discount_tag: "25% discount with code Zima applied",
       order_btn: "Order this set",
     },
     advisor: {
@@ -563,13 +563,13 @@ export const dictionary = {
       q4: "Do you deliver across all of Wroclaw?",
       a4: "Yes! We deliver to every district of Wroclaw (Stare Miasto, Krzyki, Fabryczna, Psie Pole, Śródmieście, etc.) with free door-to-door evening delivery.",
       q5: "How is GoodLunch different from ordering from restaurants on Uber Eats or Pyszne.pl?",
-      a5: "For the price of a single restaurant takeout dish (from 33.75 zł with code Jesień), you receive full balanced home-cooked meals for the entire day (breakfast, lunch, dinner) without extra delivery fees.",
+      a5: "For the price of a single restaurant takeout dish (from 33.75 zł with code Zima), you receive full balanced home-cooked meals for the entire day (breakfast, lunch, dinner) without extra delivery fees.",
     },
   },
   be: {
     meta: {
       title: "GoodLunch | Дастаўка ежы Уроцлаў & Кейтарынг – Хатнія абеды ад 33,75 zł",
-      desc: "Смачная хатняя ежа з бясплатнай дастаўкай пад дзверы ва Уроцлаве. Свежыя абеды, супы і вячэры на ўвесь дзень па цане фастфуду. Зніжка -25% на першы заказ з кодам Jesień (усяго ад 33,75 zł)!",
+      desc: "Смачная хатняя ежа з бясплатнай дастаўкай пад дзверы ва Уроцлаве. Свежыя абеды, супы і вячэры на ўвесь дзень па цане фастфуду. Зніжка -25% на першы заказ з кодам Zima (усяго ад 33,75 zł)!",
       keywords: "дастаўка ежы Уроцлаў, хатнія абеды Уроцлаў, дастаўка абедаў Уроцлаў, кейтарынг Уроцлаў, рацыёны ежы Уроцлаў, замовіць ежу Уроцлаў, польская кухня дастаўка Уроцлаў, ежа на дом Уроцлаў, здаровае харчаванне Уроцлаў, танны кейтарынг Уроцлаў, комплексныя абеды Уроцлаў, ежа пад дзверы Уроцлаў, гатовая ежа Уроцлаў, абеды на працу Уроцлаў",
     },
     nav: {
@@ -580,8 +580,8 @@ export const dictionary = {
       cta: "Замовіць",
     },
         promo: {
-      code: "Jesień",
-      badge: "Промакод -25%: Jesień",
+      code: "Zima",
+      badge: "Промакод -25%: Zima",
       label: "Промакод на 1-шы заказ:",
       helper: "Увядзіце промакод у кошыку Mobilny Catering, каб атрымаць зніжку -25% на ўвесь заказ!",
       copy_btn: "Скапіяваць",
@@ -591,7 +591,7 @@ export const dictionary = {
       badge: "Уроцлаў: Ежа пад дзверы",
       title: "Смачная хатняя ежа на ўвесь дзень па цане аднаго бургера:",
       subtitle: "Забудзь пра гатаванне і крамы. Свежы рацыён (сняданак, суп, асноўныя стравы + хлеб) з бясплатнай дастаўкай ва Уроцлаве.",
-      trial_price_label: "З кодам Jesień (-25%)",
+      trial_price_label: "З кодам Zima (-25%)",
       cta_main: "Замовіць са зніжкай -25%",
       cta_menu: "Паглядзець меню",
     },
@@ -638,7 +638,7 @@ export const dictionary = {
       },
       unknown_btn: "Не ведаю колькі трэба",
       price_label: "Цана за пробны дзень:",
-      discount_tag: "Зніжка -25% з кодам Jesień улічана",
+      discount_tag: "Зніжка -25% з кодам Zima улічана",
       order_btn: "Замовіць гэты набор",
     },
     advisor: {
@@ -703,7 +703,7 @@ export const dictionary = {
       q4: "Ці дастаўляеце вы па ўсім Уроцлаве?",
       a4: "Так! Бясплатная дастаўка ажыццяўляецца ва ўсе раёны Уроцлава (Stare Miasto, Krzyki, Fabryczna, Psie Pole, Śródmieście, Jagodno і інш.). Кур'ер пакідае пакет каля вашых дзвярэй штовечар.",
       q5: "Чым GoodLunch адрозніваецца ад замовы з рэстарана ці Uber Eats / Pyszne.pl?",
-      a5: "Па цане адной рэстараннай стравы (ад 33,75 zł з промакодам Jesień) вы атрымліваеце паўнавартаснае хатняе харчаванне на ўвесь дзень: сняданак, абед і вячэру без лішніх выдаткаў на дастаўку.",
+      a5: "Па цане адной рэстараннай стравы (ад 33,75 zł з промакодам Zima) вы атрымліваеце паўнавартаснае хатняе харчаванне на ўвесь дзень: сняданак, абед і вячэру без лішніх выдаткаў на дастаўку.",
     },
   },
 };

@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 
   return {
     title: dict.meta?.title || 'GoodLunch | Catering Dietetyczny & Domowe Obiady w całej Polsce – od 37,50 zł',
-    description: dict.meta?.desc || 'Pyszne domowe jedzenie i catering dietetyczny z dostawą w całej Polsce. Zniżka -25% na pierwsze zamówienie z kodem Jesień!',
+    description: dict.meta?.desc || 'Pyszne domowe jedzenie i catering dietetyczny z dostawą w całej Polsce. Zniżka -25% na pierwsze zamówienie z kodem Zima!',
     alternates: {
       canonical: `${SITE_URL}/${lang}/global`,
       languages: {

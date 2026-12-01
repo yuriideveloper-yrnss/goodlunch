@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { TwoStepForm } from '@/components/ui/TwoStepForm'
+import { WinterSectionDecor } from '@/components/winter/WinterDecor'
 
 export default function LeadForm({ dict, lang, isGlobal = false }: { dict: any, lang: string, isGlobal?: boolean }) {
   const [success, setSuccess] = useState(false)
@@ -24,6 +25,7 @@ export default function LeadForm({ dict, lang, isGlobal = false }: { dict: any, 
     <section className="py-24 bg-brand-dark text-white relative overflow-hidden" id="order">
       {/* Декор */}
       <div className="absolute top-0 right-0 w-64 h-64 bg-brand-orange opacity-20 blur-[100px] rounded-full"></div>
+      <WinterSectionDecor variant="leadform" />
 
       <div className="container mx-auto px-4 relative z-10 flex flex-col md:flex-row gap-12 items-center">
 
@@ -34,7 +36,7 @@ export default function LeadForm({ dict, lang, isGlobal = false }: { dict: any, 
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
             {dict.form.title} <br />
-            <span className="text-brand-orange">-25% OFF z kodem Jesień</span>
+            <span className="text-brand-orange">-25% OFF z kodem Zima</span>
           </h2>
           <p className="text-gray-400 text-lg mb-8">
             {dict.form.subtitle}

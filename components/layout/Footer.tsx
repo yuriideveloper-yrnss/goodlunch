@@ -2,6 +2,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { trackEvent } from '@/lib/tracking'
+import { WinterSectionDecor } from '@/components/winter/WinterDecor'
 
 export default function Footer({ lang }: { lang: string }) {
     const currentYear = new Date().getFullYear();
@@ -16,8 +17,9 @@ export default function Footer({ lang }: { lang: string }) {
     const copyText = text[lang] || text.en;
 
     return (
-        <footer className="bg-brand-dark text-white py-12 border-t border-brand-orange/20">
-            <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+        <footer className="bg-brand-dark text-white py-12 border-t border-brand-orange/20 relative overflow-hidden">
+            <WinterSectionDecor variant="footer" />
+            <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6 relative z-10">
 
                 {/* LOGO */}
                 <div className="flex items-center gap-2">

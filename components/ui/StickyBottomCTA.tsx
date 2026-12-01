@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 import { trackEvent } from '@/lib/tracking'
 import { useOrder } from '@/components/providers/OrderProvider'
+import { ButtonGarland } from '@/components/winter/ButtonGarland'
 
 export default function StickyBottomCTA({ 
   lang, 
@@ -56,8 +57,9 @@ export default function StickyBottomCTA({
             <button
               type="button"
               onClick={handleButtonClick}
-              className="group flex items-center justify-between w-full bg-brand-orange hover:bg-orange-600 active:scale-[0.98] text-white font-bold py-3.5 px-5 rounded-2xl shadow-xl shadow-brand-orange/40 transition-all duration-200 border border-orange-400/30 cursor-pointer"
+              className="relative group flex items-center justify-between w-full bg-brand-orange hover:bg-orange-600 active:scale-[0.98] text-white font-bold py-3.5 px-5 rounded-2xl shadow-xl shadow-brand-orange/40 transition-all duration-200 border border-orange-400/30 cursor-pointer"
             >
+              <ButtonGarland variant="wide" />
               <div className="flex items-center gap-2.5">
                 <span className="flex h-2.5 w-2.5 rounded-full bg-white animate-pulse" />
                 <span className="text-base font-extrabold tracking-tight">{ctaText}</span>

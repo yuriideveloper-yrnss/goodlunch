@@ -1,6 +1,6 @@
 export const PRICING = {
-  trialDiscount: 0.25, // 25% скидка по промокоду Jesień
-  promoCode: "Jesień",
+  trialDiscount: 0.25, // 25% скидка по промокоду Zima
+  promoCode: "Zima",
   meals3: [
     { value: 1300, label: "1300 kcal", price: 45 },
     { value: 1600, label: "1600 kcal", price: 50 },
@@ -16,8 +16,8 @@ export const PRICING = {
 
 // Global pricing (+5 PLN to all base tiers for Poland-wide delivery)
 export const GLOBAL_PRICING = {
-  trialDiscount: 0.25, // 25% скидка по промокоду Jesień
-  promoCode: "Jesień",
+  trialDiscount: 0.25, // 25% скидка по промокоду Zima
+  promoCode: "Zima",
   meals3: [
     { value: 1300, label: "1300 kcal", price: 50 },
     { value: 1600, label: "1600 kcal", price: 55 },

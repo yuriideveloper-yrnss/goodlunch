@@ -6,6 +6,8 @@ import Image from 'next/image'
 import { trackEvent } from '@/lib/tracking'
 import { useOrder } from '@/components/providers/OrderProvider'
 import { PromoCodeBox } from '@/components/ui/PromoCodeBox'
+import { WinterSectionDecor } from '@/components/winter/WinterDecor'
+import { ButtonGarland } from '@/components/winter/ButtonGarland'
 
 export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { lang: string, dict: any, isOld?: boolean, isGlobal?: boolean }) {
   const regularPrice = isGlobal ? '50 zł' : '45 zł'
@@ -17,6 +19,9 @@ export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { 
 
       {/* Свечение справа сверху (Ambient Light) */}
       <div className="absolute -top-20 -right-20 w-[320px] sm:w-[500px] h-[320px] sm:h-[500px] bg-brand-orange/20 blur-[60px] sm:blur-[80px] rounded-full pointer-events-none transform-gpu"></div>
+
+      {/* Winter Pine & Tree Edge Decor */}
+      <WinterSectionDecor variant="hero" />
 
       {/* Контейнер */}
       <div className="container mx-auto px-4 z-10 flex-1 flex flex-col lg:flex-row gap-2 sm:gap-6 lg:gap-12 items-center justify-between lg:justify-center w-full max-w-6xl">
@@ -70,8 +75,9 @@ export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { 
                 trackEvent('hero_cta_click', { target: 'quick_order_modal', isGlobal })
                 openQuickOrder({ package: 'meals3', isOld: isOld || isGlobal, isGlobal })
               }}
-              className="w-full text-base sm:text-lg py-3.5 sm:py-4 px-6 shadow-brand-orange/40 shadow-xl font-black active:scale-[0.98]"
+              className="relative w-full text-base sm:text-lg py-3.5 sm:py-4 px-6 shadow-brand-orange/40 shadow-xl font-black active:scale-[0.98]"
             >
+              <ButtonGarland variant="wide" />
               {dict.hero.cta_main}
             </Button>
             <a

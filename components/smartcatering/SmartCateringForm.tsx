@@ -5,6 +5,7 @@ import { trackEvent, trackLead, getStoredAttribution } from '@/lib/tracking'
 import { getSmartCateringUrl } from '@/lib/smartcatering'
 import { useOrder } from '@/components/providers/OrderProvider'
 import { PRICING } from '@/lib/constants'
+import { ButtonGarland } from '@/components/winter/ButtonGarland'
 
 export function SmartCateringForm({
     dict,
@@ -42,7 +43,7 @@ export function SmartCateringForm({
         // Auto-copy promo code so user has it ready when external store opens
         try {
             if (navigator?.clipboard?.writeText) {
-                navigator.clipboard.writeText(PRICING.promoCode || 'Jesień')
+                navigator.clipboard.writeText(PRICING.promoCode || 'Zima')
             }
         } catch {}
 
@@ -181,8 +182,9 @@ export function SmartCateringForm({
             <button
                 disabled={isSubmitting}
                 type="submit"
-                className="w-full bg-brand-orange text-white font-bold py-4 rounded-xl shadow-lg hover:bg-orange-600 active:scale-[0.98] transition-all flex justify-center items-center mt-6 disabled:opacity-75 cursor-pointer"
+                className="relative w-full bg-brand-orange text-white font-bold py-4 rounded-xl shadow-lg hover:bg-orange-600 active:scale-[0.98] transition-all flex justify-center items-center mt-6 disabled:opacity-75 cursor-pointer"
             >
+                {!isSubmitting && <ButtonGarland variant="wide" />}
                 {isSubmitting ? (
                     <div className="w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                 ) : (

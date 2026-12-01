@@ -17,3 +17,46 @@ body {
 * {
   -webkit-tap-highlight-color: transparent;
 }
+
+/* Winter Holiday Animations (GPU-composited only) */
+@keyframes garlandTwinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.86);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.16);
+  }
+  70% {
+    opacity: 0.72;
+    transform: scale(0.96);
+  }
+}
+
+@keyframes garlandSway {
+  0%, 100% {
+    transform: rotate(-1.1deg);
+  }
+  50% {
+    transform: rotate(1.1deg);
+  }
+}
+
+.winter-bulb-glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: garlandTwinkle var(--twinkle-duration, 2.8s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+.winter-branch-sway {
+  transform-origin: top left;
+  animation: garlandSway 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-bulb-glow,
+  .winter-branch-sway {
+    animation: none !important;
+  }
+}

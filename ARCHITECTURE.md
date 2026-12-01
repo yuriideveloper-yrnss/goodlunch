@@ -53,6 +53,11 @@
 
 ### Components & Libs
 - **`components/ui/`**: Interactive micro-animations, loading animations, dialogs, reusable custom primitives (e.g., `apple-calendar-picker.tsx` for calendar date selection), and `PromoCodeBox.tsx` (1-click clipboard promo code copy box with multi-variant display).
+- **`components/winter/`**: Seasonal winter & holiday atmosphere components:
+  - `Snowfall.tsx`: Non-blocking GPU-friendly responsive canvas snowfall overlay (`z-[55]`, respects `prefers-reduced-motion` and tab visibility).
+  - `ButtonGarland.tsx`: Animated glowing SVG fairy-light garlands draped across primary CTA buttons (`wide` and `compact` variants).
+  - `HeaderGarland.tsx`: Delicate animated SVG micro-garland along the bottom edge of `Header`.
+  - `WinterDecor.tsx`: Edge-peeking transparent PNG spruce branches and miniature Christmas trees (`public/winter/mini-tree.png`, `public/winter/pine-branch.png`) for Hero, Menu, Calculator, LeadForm, and Footer sections.
 - **`components/sections/`**: Modular sections of the landing page (Hero, Reviews, Calculator):
   - `Reviews.tsx`: Locale-aware multimedia reviews gallery (serves Polish/English reviews for `pl`/`en` and Ukrainian/Russian reviews for `ua`/`ru` directly from Supabase Storage `goodlunch content` bucket).
 - **`components/smartcatering/`**: Smart Catering external order flow components:

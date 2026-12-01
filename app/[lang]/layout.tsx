@@ -9,6 +9,7 @@ import Footer from "@/components/layout/Footer";
 import StickyBottomCTA from "@/components/ui/StickyBottomCTA";
 import LoadingScreen from "@/components/ui/LoadingScreen";
 import FloatingBackgrounds from "@/components/ui/FloatingBackgrounds";
+import Snowfall from "@/components/winter/Snowfall";
 import { OrderProvider } from "@/components/providers/OrderProvider";
 import { GlobalQuickOrderModal } from "@/components/ui/QuickOrderModal";
 import CookieConsentBanner from "@/components/ui/CookieConsentBanner";
@@ -170,6 +171,7 @@ export default async function RootLayout({
           <TrackingScripts />
           <LoadingScreen text={loadingText} />
           <FloatingBackgrounds />
+          <Snowfall />
           <Header lang={lang} />
           {children}
           <Footer lang={lang} />

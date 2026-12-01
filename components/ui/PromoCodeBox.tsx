@@ -14,7 +14,7 @@ interface PromoCodeBoxProps {
 }
 
 export function PromoCodeBox({
-  code = PRICING.promoCode || 'Jesień',
+  code = PRICING.promoCode || 'Zima',
   discountText = '-25%',
   dict,
   variant = 'box',
@@ -121,8 +121,11 @@ export function PromoCodeBox({
         className={`w-full max-w-sm sm:max-w-md bg-gradient-to-r from-orange-50/95 via-white/95 to-amber-50/95 backdrop-blur-md border-2 border-dashed border-brand-orange/40 rounded-2xl p-2.5 sm:p-3 shadow-md shadow-brand-orange/10 flex items-center justify-between gap-2 sm:gap-3 ${className}`}
       >
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-orange/15 text-brand-orange flex items-center justify-center font-black text-lg flex-shrink-0 shadow-inner">
-            🏷️
+          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-sky-100 via-orange-100 to-amber-100 text-brand-orange flex items-center justify-center flex-shrink-0 shadow-inner border border-sky-200/70">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+              <path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5M4.5 9.5L7 12l-2.5 2.5M19.5 9.5L17 12l2.5 2.5" />
+            </svg>
           </div>
           <div className="min-w-0 text-left">
             <p className="text-[10px] sm:text-xs font-semibold text-gray-500 uppercase tracking-wider truncate">
@@ -191,7 +194,9 @@ export function PromoCodeBox({
     >
       <div className="flex items-center justify-between gap-3 mb-2">
         <span className="text-xs font-bold text-gray-700 flex items-center gap-1.5">
-          <span>🏷️</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="text-sky-600 flex-shrink-0" aria-hidden="true">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07" />
+          </svg>
           <span>{titleText}</span>
         </span>
         <span className="bg-brand-orange text-white text-[11px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider">

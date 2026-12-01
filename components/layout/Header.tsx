@@ -5,6 +5,7 @@ import { useState, useEffect } from 'react'
 import { useParams, usePathname } from 'next/navigation'
 import { motion, LayoutGroup } from 'framer-motion'
 import { trackEvent } from '@/lib/tracking'
+import { HeaderGarland } from '@/components/winter/HeaderGarland'
 
 const languages = [
   { code: 'pl', flag: '🇵🇱', title: 'Polski' },
@@ -131,6 +132,7 @@ export default function Header({ lang }: { lang: string }) {
         </LayoutGroup>
 
       </div>
+      <HeaderGarland scrolled={scrolled} />
     </header>
   )
 }

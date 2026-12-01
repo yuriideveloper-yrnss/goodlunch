@@ -5,6 +5,7 @@ import { getMenuForDate, generateUpcomingDays, WeekMenu, mapDbMenuToAppStructure
 import { getTranslatedTitle } from '@/lib/menuTranslations'
 import { useOrder } from '@/components/providers/OrderProvider'
 import { trackEvent } from '@/lib/tracking'
+import { WinterSectionDecor } from '@/components/winter/WinterDecor'
 
 export default function MenuCalendar({ dict, lang }: { dict: any, lang: string }) {
     const [dates, setDates] = useState<Date[]>(() => {
@@ -104,13 +105,14 @@ export default function MenuCalendar({ dict, lang }: { dict: any, lang: string }
 
     return (
         <section id="menu" className="py-24 bg-brand-bg overflow-hidden relative">
-            <div className="container mx-auto px-4 mb-4">
+            <WinterSectionDecor variant="menu" />
+            <div className="container mx-auto px-4 mb-4 relative z-10">
                 <h2 className="text-4xl font-bold text-brand-dark mb-2 text-center md:text-left">{dict.menu.title}</h2>
                 <p className="text-gray-500 text-center md:text-left">{dict.menu.subtitle} ({lang === 'pl' ? 'Tydzień' : lang === 'ua' ? 'Тиждень' : lang === 'ru' ? 'Неделя' : 'Week'} {weekNumber})</p>
             </div>
 
             {/* Календарь (Скролл) */}
-            <div className="container mx-auto px-4 mb-12 relative">
+            <div className="container mx-auto px-4 mb-12 relative z-10">
                 {/* Scroll Wrapper */}
                 <div className="relative flex items-center group">
                     {/* Left Arrow */}
@@ -172,7 +174,7 @@ export default function MenuCalendar({ dict, lang }: { dict: any, lang: string }
             </div>
 
             {/* Меню на выбранный день */}
-            <div className="container mx-auto px-4">
+            <div className="container mx-auto px-4 relative z-10">
                 <AnimatePresence mode="wait">
                     <motion.div
                         key={selectedDate.toDateString()}

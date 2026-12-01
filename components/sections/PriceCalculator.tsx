@@ -7,6 +7,8 @@ import { OrderModal } from '@/components/ui/OrderModal'
 import { CalorieAdvisor } from '@/components/ui/CalorieAdvisor'
 import { PromoCodeBox } from '@/components/ui/PromoCodeBox'
 import { trackEvent } from '@/lib/tracking'
+import { WinterSectionDecor } from '@/components/winter/WinterDecor'
+import { ButtonGarland } from '@/components/winter/ButtonGarland'
 
 export default function PriceCalculator({ dict, lang = 'pl', isGlobal = false }: { dict: any; lang?: string; isGlobal?: boolean }) {
   const pricingTiers = isGlobal ? GLOBAL_PRICING : PRICING
@@ -39,8 +41,9 @@ export default function PriceCalculator({ dict, lang = 'pl', isGlobal = false }:
   }
 
   return (
-    <section id="cennik" className="py-20 bg-white relative z-10">
-      <div className="container mx-auto px-4">
+    <section id="cennik" className="py-20 bg-white relative z-10 overflow-hidden">
+      <WinterSectionDecor variant="calculator" />
+      <div className="container mx-auto px-4 relative z-10">
         <h2 className="text-3xl font-bold text-center mb-12">{dict.calc.title}</h2>
 
         <div className="max-w-3xl mx-auto bg-brand-bg rounded-3xl p-8 shadow-sm border border-gray-100">
@@ -149,8 +152,9 @@ export default function PriceCalculator({ dict, lang = 'pl', isGlobal = false }:
                 setIsModalOpen(true);
                 trackEvent('calculator_order_click', { package: mealPackage, calories: calories, price: trialPrice });
               }}
-              className="w-full sm:w-auto bg-brand-orange hover:bg-orange-600 text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold shadow-lg shadow-brand-orange/30 whitespace-nowrap text-base"
+              className="relative w-full sm:w-auto bg-brand-orange hover:bg-orange-600 text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold shadow-lg shadow-brand-orange/30 whitespace-nowrap text-base"
             >
+              <ButtonGarland variant="compact" />
               {dict.calc.order_btn}
             </motion.button>
           </div>
