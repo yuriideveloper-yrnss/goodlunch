@@ -8,7 +8,7 @@ import { CalorieAdvisor } from '@/components/ui/CalorieAdvisor'
 import { PromoCodeBox } from '@/components/ui/PromoCodeBox'
 import { trackEvent } from '@/lib/tracking'
 import { WinterSectionDecor } from '@/components/winter/WinterDecor'
-import { ButtonGarland } from '@/components/winter/ButtonGarland'
+import { FestiveButtonDecor } from '@/components/winter/FestiveButtonDecor'
 
 export default function PriceCalculator({ dict, lang = 'pl', isGlobal = false }: { dict: any; lang?: string; isGlobal?: boolean }) {
   const pricingTiers = isGlobal ? GLOBAL_PRICING : PRICING
@@ -91,9 +91,9 @@ export default function PriceCalculator({ dict, lang = 'pl', isGlobal = false }:
 
           {/* Вибір ккал */}
           <div className="mb-10">
-            <div className="flex justify-between mb-4">
+            <div className="flex justify-between items-center gap-2 mb-4">
               <label className="font-semibold text-gray-700">{dict.calc.choose_kcal}</label>
-              <span className="text-brand-orange font-bold text-lg">{calories} kcal</span>
+              <span className="text-brand-orange font-bold text-lg whitespace-nowrap">{calories} kcal</span>
             </div>
 
             <div className={`grid gap-1.5 sm:gap-2 p-1 bg-white rounded-xl shadow-sm relative ${mealPackage === 'meals4' ? 'grid-cols-4' : 'grid-cols-3'}`}>
@@ -154,7 +154,7 @@ export default function PriceCalculator({ dict, lang = 'pl', isGlobal = false }:
               }}
               className="relative w-full sm:w-auto bg-brand-orange hover:bg-orange-600 text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold shadow-lg shadow-brand-orange/30 whitespace-nowrap text-base"
             >
-              <ButtonGarland variant="compact" />
+              <FestiveButtonDecor variant="pine-wrap" />
               {dict.calc.order_btn}
             </motion.button>
           </div>

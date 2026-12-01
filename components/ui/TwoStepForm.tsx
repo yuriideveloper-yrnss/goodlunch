@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { trackEvent, trackLead, getStoredAttribution } from '@/lib/tracking'
 import { AppleCalendarPicker } from '@/components/ui/apple-calendar-picker'
+import { FestiveButtonDecor } from '@/components/winter/FestiveButtonDecor'
 
 const getTomorrowDate = () => {
     const tomorrow = new Date();
@@ -347,8 +348,9 @@ export function TwoStepForm({ dict, defaultData = {}, lang = 'unknown', isGlobal
                             <button
                                 disabled={isSubmitting}
                                 type="submit"
-                                className="flex-[2] bg-brand-orange text-white font-bold py-4 rounded-xl shadow-lg hover:bg-orange-600 active:scale-[0.98] transition-all flex justify-center items-center disabled:opacity-75"
+                                className="relative flex-[2] bg-brand-orange text-white font-bold py-4 rounded-xl shadow-lg hover:bg-orange-600 active:scale-[0.98] transition-all flex justify-center items-center disabled:opacity-75"
                             >
+                                {!isSubmitting && <FestiveButtonDecor variant="ribbon-bow" />}
                                 {isSubmitting ? (
                                     <div className="w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                                 ) : (

@@ -1,7 +1,7 @@
 'use client'
 import { useId } from 'react'
 
-interface HeaderBulb {
+interface SwagBulb {
   x: number
   y: number
   rot: number
@@ -10,7 +10,7 @@ interface HeaderBulb {
   delay: string
 }
 
-const MOBILE_BULBS: HeaderBulb[] = [
+const MOBILE_BULBS: SwagBulb[] = [
   { x: 26, y: 10.5, rot: 12, tone: 'gold', dur: '2.8s', delay: '0s' },
   { x: 65, y: 13.0, rot: 0, tone: 'red', dur: '3.2s', delay: '0.6s' },
   { x: 104, y: 10.5, rot: -12, tone: 'cream', dur: '2.6s', delay: '1.2s' },
@@ -22,7 +22,7 @@ const MOBILE_BULBS: HeaderBulb[] = [
   { x: 364, y: 10.5, rot: -12, tone: 'emerald', dur: '2.9s', delay: '1.1s' },
 ]
 
-const DESKTOP_BULBS: HeaderBulb[] = Array.from({ length: 24 }, (_, idx) => {
+const DESKTOP_BULBS: SwagBulb[] = Array.from({ length: 24 }, (_, idx) => {
   const segmentWidth = 1440 / 8
   const segIndex = Math.floor(idx / 3)
   const localIdx = idx % 3
@@ -30,7 +30,7 @@ const DESKTOP_BULBS: HeaderBulb[] = Array.from({ length: 24 }, (_, idx) => {
   const xOffset = localIdx === 0 ? 44 : localIdx === 1 ? 90 : 136
   const y = localIdx === 1 ? 15.2 : 11.2
   const rot = localIdx === 0 ? 11 : localIdx === 1 ? 0 : -11
-  const tones: HeaderBulb['tone'][] = ['gold', 'cream', 'red', 'gold', 'emerald', 'cream']
+  const tones: SwagBulb['tone'][] = ['gold', 'cream', 'red', 'gold', 'emerald', 'cream']
   return {
     x: xBase + xOffset,
     y,
@@ -48,7 +48,7 @@ const TONE_COLORS = {
   emerald: { body: '#34D399', core: '#D1FAE5' },
 } as const
 
-export function HeaderGarland({ scrolled = false }: { scrolled?: boolean }) {
+export function HeroTopGarland() {
   const uid = useId().replace(/:/g, '')
 
   const renderDefs = (prefix: string) => (
@@ -76,7 +76,7 @@ export function HeaderGarland({ scrolled = false }: { scrolled?: boolean }) {
     </defs>
   )
 
-  const renderBulb = (b: HeaderBulb, i: number, prefix: string) => {
+  const renderBulb = (b: SwagBulb, i: number, prefix: string) => {
     const colors = TONE_COLORS[b.tone]
     return (
       <g key={i} transform={`translate(${b.x}, ${b.y}) rotate(${b.rot})`}>
@@ -113,11 +113,9 @@ export function HeaderGarland({ scrolled = false }: { scrolled?: boolean }) {
   return (
     <div
       aria-hidden="true"
-      className={`pointer-events-none select-none absolute left-0 right-0 top-full overflow-hidden transition-opacity duration-300 ${
-        scrolled ? 'opacity-65' : 'opacity-95'
-      }`}
+      className="pointer-events-none select-none absolute top-[50px] sm:top-[58px] left-0 right-0 z-[2] overflow-hidden opacity-90"
     >
-      {/* Mobile SVG (3 swags across 390px) */}
+      {/* Mobile SVG */}
       <svg
         viewBox="0 0 390 22"
         className="w-full h-[18px] sm:hidden block overflow-visible"
@@ -135,7 +133,7 @@ export function HeaderGarland({ scrolled = false }: { scrolled?: boolean }) {
         {MOBILE_BULBS.map((b, i) => renderBulb(b, i, `${uid}-m`))}
       </svg>
 
-      {/* Desktop SVG (8 swags across 1440px) */}
+      {/* Desktop SVG */}
       <svg
         viewBox="0 0 1440 28"
         className="hidden sm:block w-full h-[24px] overflow-visible"

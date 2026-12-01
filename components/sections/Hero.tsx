@@ -7,7 +7,8 @@ import { trackEvent } from '@/lib/tracking'
 import { useOrder } from '@/components/providers/OrderProvider'
 import { PromoCodeBox } from '@/components/ui/PromoCodeBox'
 import { WinterSectionDecor } from '@/components/winter/WinterDecor'
-import { ButtonGarland } from '@/components/winter/ButtonGarland'
+import { FestiveButtonDecor } from '@/components/winter/FestiveButtonDecor'
+import { HeroTopGarland } from '@/components/winter/HeroTopGarland'
 
 export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { lang: string, dict: any, isOld?: boolean, isGlobal?: boolean }) {
   const regularPrice = isGlobal ? '50 zł' : '45 zł'
@@ -15,10 +16,13 @@ export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { 
   const { openQuickOrder } = useOrder()
 
   return (
-    <section className="relative min-h-screen min-h-[100dvh] flex flex-col justify-between overflow-hidden bg-brand-bg pt-14 pb-4 sm:pt-20 sm:pb-8 lg:py-0 lg:justify-center">
+    <section className="relative min-h-screen min-h-[100dvh] flex flex-col justify-between overflow-hidden bg-brand-bg pt-[78px] pb-5 sm:pt-24 sm:pb-10 lg:pt-28 lg:pb-14 lg:justify-center">
 
       {/* Свечение справа сверху (Ambient Light) */}
       <div className="absolute -top-20 -right-20 w-[320px] sm:w-[500px] h-[320px] sm:h-[500px] bg-brand-orange/20 blur-[60px] sm:blur-[80px] rounded-full pointer-events-none transform-gpu"></div>
+
+      {/* Festive Hero Top Garland (stays cleanly inside Hero) */}
+      <HeroTopGarland />
 
       {/* Winter Pine & Tree Edge Decor */}
       <WinterSectionDecor variant="hero" />
@@ -67,7 +71,7 @@ export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { 
           </div>
 
           {/* CTA Buttons — прижаты к низу на мобилках */}
-          <div className="flex flex-col gap-2 sm:gap-2.5 w-full max-w-sm sm:max-w-md mt-auto pt-2 pb-[env(safe-area-inset-bottom,0px)]">
+          <div className="flex flex-col gap-2 sm:gap-2.5 w-full max-w-sm sm:max-w-md mt-auto pt-3 pb-[env(safe-area-inset-bottom,0px)]">
             <Button
               size="md"
               variant="primary"
@@ -77,7 +81,7 @@ export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { 
               }}
               className="relative w-full text-base sm:text-lg py-3.5 sm:py-4 px-6 shadow-brand-orange/40 shadow-xl font-black active:scale-[0.98]"
             >
-              <ButtonGarland variant="wide" />
+              <FestiveButtonDecor variant="fairy-lights" />
               {dict.hero.cta_main}
             </Button>
             <a
@@ -98,15 +102,15 @@ export default function Hero({ lang, dict, isOld = false, isGlobal = false }: { 
 
         {/* Визуальная часть (ЕДА НА МОБИЛКЕ НАВЕРХУ - увеличенный масштаб) */}
         <div className="w-full lg:w-[52%] relative flex justify-center items-center order-1 lg:order-2 flex-shrink-0 pt-2 lg:pt-0">
-          {/* Контейнер для картинки: Мобилка адаптивно 240px-330px, Десктоп до 680px */}
-          <div className="relative w-[240px] h-[240px] min-[380px]:w-[270px] min-[380px]:h-[270px] sm:w-[340px] sm:h-[340px] md:w-[420px] md:h-[420px] lg:w-[580px] lg:h-[580px] xl:w-[680px] xl:h-[680px]">
+          {/* Контейнер для картинки: Мобилка адаптивно 225px-255px, Десктоп до 660px */}
+          <div className="relative w-[225px] h-[225px] min-[380px]:w-[255px] min-[380px]:h-[255px] sm:w-[340px] sm:h-[340px] md:w-[420px] md:h-[420px] lg:w-[560px] lg:h-[560px] xl:w-[640px] xl:h-[640px]">
 
             {/* Плашка цены (плавает) */}
             <motion.div
               initial={{ y: 15, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ delay: 0.2, duration: 0.4 }}
-              className="absolute top-1 -left-2 sm:top-6 sm:-left-4 lg:top-14 lg:-left-6 bg-white/95 backdrop-blur-md py-1.5 px-3 sm:py-3 sm:px-5 rounded-2xl sm:rounded-3xl shadow-xl z-20 border border-white/80"
+              className="absolute top-2 -left-1 sm:top-6 sm:-left-4 lg:top-12 lg:-left-6 bg-white/95 backdrop-blur-md py-1.5 px-3 sm:py-3 sm:px-5 rounded-2xl sm:rounded-3xl shadow-xl z-20 border border-white/80"
             >
               <p className="text-[10px] sm:text-xs text-gray-500 font-semibold uppercase tracking-wider mb-0.5">
                 {dict.hero.trial_price_label}

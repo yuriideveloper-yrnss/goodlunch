@@ -5,7 +5,7 @@ import { trackEvent, trackLead, getStoredAttribution } from '@/lib/tracking'
 import { getSmartCateringUrl } from '@/lib/smartcatering'
 import { useOrder } from '@/components/providers/OrderProvider'
 import { PRICING } from '@/lib/constants'
-import { ButtonGarland } from '@/components/winter/ButtonGarland'
+import { FestiveButtonDecor } from '@/components/winter/FestiveButtonDecor'
 
 export function SmartCateringForm({
     dict,
@@ -184,7 +184,7 @@ export function SmartCateringForm({
                 type="submit"
                 className="relative w-full bg-brand-orange text-white font-bold py-4 rounded-xl shadow-lg hover:bg-orange-600 active:scale-[0.98] transition-all flex justify-center items-center mt-6 disabled:opacity-75 cursor-pointer"
             >
-                {!isSubmitting && <ButtonGarland variant="wide" />}
+                {!isSubmitting && <FestiveButtonDecor variant="ribbon-bow" />}
                 {isSubmitting ? (
                     <div className="w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                 ) : (

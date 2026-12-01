@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 import { trackEvent } from '@/lib/tracking'
 import { useOrder } from '@/components/providers/OrderProvider'
-import { ButtonGarland } from '@/components/winter/ButtonGarland'
+import { FestiveButtonDecor } from '@/components/winter/FestiveButtonDecor'
 
 export default function StickyBottomCTA({ 
   lang, 
@@ -23,11 +23,11 @@ export default function StickyBottomCTA({
   const isGlobalRoute = isGlobal || pathname?.includes('/global')
   const currentCtaPrice = isGlobalRoute ? '37,50 zł' : '33,75 zł'
   const [visible, setVisible] = useState(false)
+  const [isOrderVisible, setIsOrderVisible] = useState(false)
   const { openQuickOrder } = useOrder()
 
   useEffect(() => {
     const handleScroll = () => {
-      // Trigger appearance once scrolled past 75% of window height (leaving hero)
       const threshold = window.innerHeight * 0.75
       setVisible(window.scrollY > threshold)
     }
@@ -37,6 +37,21 @@ export default function StickyBottomCTA({
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  // Hide sticky bar when the bottom #order lead form is visible in viewport
+  useEffect(() => {
+    const orderEl = document.getElementById('order')
+    if (!orderEl || typeof IntersectionObserver === 'undefined') return
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        setIsOrderVisible(Boolean(entries[0]?.isIntersecting))
+      },
+      { threshold: 0.12 }
+    )
+    observer.observe(orderEl)
+    return () => observer.disconnect()
+  }, [pathname])
+
   const handleButtonClick = () => {
     const isOldRoute = isOld || pathname?.includes('/old') || isGlobalRoute
     trackEvent('sticky_bottom_cta_click', { lang, target: 'quick_order_modal', isGlobal: isGlobalRoute })
@@ -45,7 +60,7 @@ export default function StickyBottomCTA({
 
   return (
     <AnimatePresence>
-      {visible && (
+      {visible && !isOrderVisible && (
         <motion.div
           initial={{ y: 100, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -59,9 +74,16 @@ export default function StickyBottomCTA({
               onClick={handleButtonClick}
               className="relative group flex items-center justify-between w-full bg-brand-orange hover:bg-orange-600 active:scale-[0.98] text-white font-bold py-3.5 px-5 rounded-2xl shadow-xl shadow-brand-orange/40 transition-all duration-200 border border-orange-400/30 cursor-pointer"
             >
-              <ButtonGarland variant="wide" />
+              <FestiveButtonDecor variant="snow-cap" />
               <div className="flex items-center gap-2.5">
-                <span className="flex h-2.5 w-2.5 rounded-full bg-white animate-pulse" />
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  className="w-4 h-4 text-amber-200 flex-shrink-0 winter-star-twinkle"
+                  fill="currentColor"
+                >
+                  <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+                </svg>
                 <span className="text-base font-extrabold tracking-tight">{ctaText}</span>
               </div>
               <div className="flex items-center gap-1.5 bg-white/20 px-3 py-1 rounded-xl text-sm font-black whitespace-nowrap flex-shrink-0">

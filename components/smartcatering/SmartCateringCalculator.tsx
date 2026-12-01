@@ -7,7 +7,7 @@ import { useOrder } from '@/components/providers/OrderProvider'
 import { trackEvent } from '@/lib/tracking'
 import { PromoCodeBox } from '@/components/ui/PromoCodeBox'
 import { WinterSectionDecor } from '@/components/winter/WinterDecor'
-import { ButtonGarland } from '@/components/winter/ButtonGarland'
+import { FestiveButtonDecor } from '@/components/winter/FestiveButtonDecor'
 
 const SmartCateringModal = dynamic(
   () => import('@/components/smartcatering/SmartCateringModal').then((mod) => mod.SmartCateringModal),
@@ -101,19 +101,19 @@ export default function SmartCateringCalculator({ dict, lang }: { dict: any; lan
 
           {/* Wybór kcal */}
           <div className="mb-10">
-            <div className="flex justify-between mb-4">
+            <div className="flex justify-between items-center gap-2 mb-4">
               <label className="font-semibold text-gray-700">{dict.calc.choose_kcal}</label>
-              <span className="text-brand-orange font-bold text-lg">{calories} kcal</span>
+              <span className="text-brand-orange font-bold text-lg whitespace-nowrap">{calories} kcal</span>
             </div>
 
-            <div className="flex gap-2 flex-wrap sm:flex-nowrap bg-white p-1 rounded-xl shadow-sm relative">
+            <div className={`grid gap-1.5 sm:gap-2 bg-white p-1 rounded-xl shadow-sm relative ${mealPackage === 'meals4' ? 'grid-cols-4' : 'grid-cols-3'}`}>
               {currentOptions.map((tier) => {
                 const isActive = calories === tier.value;
                 return (
                   <button
                     key={tier.value}
                     onClick={() => setCalories(tier.value)}
-                    className={`flex-1 min-w-[80px] py-3 rounded-lg text-sm font-bold transition-colors relative z-10 ${
+                    className={`py-2.5 sm:py-3 px-1 rounded-lg text-xs sm:text-sm font-bold transition-colors relative z-10 text-center whitespace-nowrap ${
                       isActive ? 'text-white' : 'text-gray-600 hover:text-gray-800'
                     }`}
                   >
@@ -169,7 +169,7 @@ export default function SmartCateringCalculator({ dict, lang }: { dict: any; lan
               }}
               className="relative w-full sm:w-auto bg-brand-orange hover:bg-orange-600 text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold shadow-lg shadow-brand-orange/30 cursor-pointer whitespace-nowrap text-base"
             >
-              <ButtonGarland variant="compact" />
+              <FestiveButtonDecor variant="pine-wrap" />
               {dict.calc.order_btn}
             </motion.button>
           </div>

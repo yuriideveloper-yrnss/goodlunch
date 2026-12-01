@@ -43,20 +43,56 @@ body {
   }
 }
 
+@keyframes ornamentSway {
+  0%, 100% {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: rotate(2.2deg);
+  }
+}
+
+@keyframes starTwinkle {
+  0%, 100% {
+    opacity: 0.68;
+    transform: scale(0.92) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(12deg);
+  }
+}
+
 .winter-bulb-glow {
   transform-box: fill-box;
   transform-origin: center;
+  will-change: transform, opacity;
   animation: garlandTwinkle var(--twinkle-duration, 2.8s) ease-in-out var(--twinkle-delay, 0s) infinite;
 }
 
 .winter-branch-sway {
   transform-origin: top left;
+  will-change: transform;
   animation: garlandSway 8s ease-in-out infinite;
+}
+
+.winter-ornament-sway {
+  transform-origin: top center;
+  will-change: transform;
+  animation: ornamentSway 6.5s ease-in-out infinite;
+}
+
+.winter-star-twinkle {
+  transform-origin: center;
+  will-change: transform, opacity;
+  animation: starTwinkle 2.8s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .winter-bulb-glow,
-  .winter-branch-sway {
+  .winter-branch-sway,
+  .winter-ornament-sway,
+  .winter-star-twinkle {
     animation: none !important;
   }
 }

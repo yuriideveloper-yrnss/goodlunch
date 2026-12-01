@@ -5,7 +5,6 @@ import { useState, useEffect } from 'react'
 import { useParams, usePathname } from 'next/navigation'
 import { motion, LayoutGroup } from 'framer-motion'
 import { trackEvent } from '@/lib/tracking'
-import { HeaderGarland } from '@/components/winter/HeaderGarland'
 
 const languages = [
   { code: 'pl', flag: '🇵🇱', title: 'Polski' },
@@ -58,7 +57,7 @@ export default function Header({ lang }: { lang: string }) {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white/90 backdrop-blur-md shadow-sm py-2' : 'bg-transparent py-2.5 sm:py-3.5'
+        scrolled ? 'bg-white/92 backdrop-blur-md shadow-sm border-b border-sky-100/80 py-2' : 'bg-transparent py-2.5 sm:py-3.5'
       }`}
     >
       <div className="container mx-auto px-4 flex justify-between items-center gap-3">
@@ -71,15 +70,30 @@ export default function Header({ lang }: { lang: string }) {
           className="flex items-center gap-2 flex-shrink-0 cursor-pointer group"
           onClick={() => trackEvent('click_instagram_logo')}
         >
-          <div className="relative w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full overflow-hidden border-2 border-brand-orange group-hover:scale-105 transition-transform">
-            <Image
-              src="/logo.png"
-              alt="GoodLunch Logo"
-              fill
-              sizes="40px"
-              loading="lazy"
-              className="object-cover"
-            />
+          <div className="relative w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 flex-shrink-0">
+            <div className="relative w-full h-full rounded-full overflow-hidden border-2 border-brand-orange group-hover:scale-105 transition-transform">
+              <Image
+                src="/logo.png"
+                alt="GoodLunch Logo"
+                fill
+                sizes="40px"
+                loading="lazy"
+                className="object-cover"
+              />
+            </div>
+            {/* Tiny festive Polish pine & berry sprig perched on logo rim */}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 20"
+              className="pointer-events-none absolute -top-1.5 -left-1.5 w-5 h-4 drop-shadow-[0_1px_2px_rgba(0,0,0,0.25)]"
+              fill="none"
+            >
+              <path d="M4,12 Q10,6 18,7" stroke="#14532D" strokeWidth="2.2" strokeLinecap="round" />
+              <path d="M7,9 L4,4 M10,8 L9,2 M14,7 L15,2 M8,12 L5,16 M12,10 L12,15" stroke="#166534" strokeWidth="1.6" strokeLinecap="round" />
+              <circle cx="11.5" cy="9.5" r="2.2" fill="#DC2626" />
+              <circle cx="14.5" cy="11" r="1.9" fill="#B91C1C" />
+              <circle cx="11" cy="8.8" r="0.6" fill="#FCA5A5" />
+            </svg>
           </div>
           <span className="hidden sm:inline-block font-bold text-base sm:text-lg tracking-tight text-brand-dark">
             Good<span className="text-brand-orange">Lunch</span>
@@ -132,7 +146,6 @@ export default function Header({ lang }: { lang: string }) {
         </LayoutGroup>
 
       </div>
-      <HeaderGarland scrolled={scrolled} />
     </header>
   )
 }

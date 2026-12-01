@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { WinterSectionDecor } from '@/components/winter/WinterDecor'
 
 export default function FAQ({ dict }: { dict: any }) {
   const [open, setOpen] = useState<number | null>(null)
@@ -14,8 +15,9 @@ export default function FAQ({ dict }: { dict: any }) {
   ]
 
   return (
-    <section id="faq" className="py-20 sm:py-24 bg-brand-bg">
-      <div className="container mx-auto px-4 max-w-3xl">
+    <section id="faq" className="py-20 sm:py-24 bg-brand-bg relative overflow-hidden">
+      <WinterSectionDecor variant="faq" />
+      <div className="container mx-auto px-4 max-w-3xl relative z-10">
         <h2 className="text-2xl sm:text-3xl font-extrabold text-center mb-10 sm:mb-12 text-brand-dark">
           {dict.faq.title}
         </h2>
